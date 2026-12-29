@@ -14,24 +14,30 @@ in
   };
 
   config = lib.mkIf cfg.enable {
+    programs.delta = {
+      enable = true;
+      enableGitIntegration = true;
+    };
     programs.git = {
     enable = true;
-    delta.enable = true;
-    userName = "Chris Wren";
-    userEmail = "chriswrendeveloper@gmail.com";
 
     signing = {
       key = "";
       signByDefault = true;
     };
 
-    aliases = {
-      cleanup = "!git branch --merged | grep  -v '\\*\\|master\\|develop' | xargs -n 1 -r git branch -d";
-      prettylog = "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(r) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative";
-      root = "rev-parse --show-toplevel";
-    };
+    settings = {
+      user = {
+        name = "Chris Wren";
+        email = "chriswrendeveloper@gmail.com";
+      };
 
-    extraConfig = {
+      alias = {
+        cleanup = "!git branch --merged | grep  -v '\\*\\|master\\|develop' | xargs -n 1 -r git branch -d";
+        prettylog = "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(r) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative";
+        root = "rev-parse --show-toplevel";
+      };
+
       branch.autosetuprebase = "always";
       color.ui = true;
       core.askPass = "";

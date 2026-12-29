@@ -5,8 +5,8 @@
   ...
 }:
 let
-  isDarwin = pkgs.stdenv.isDarwin;
-  isLinux = pkgs.stdenv.isLinux;
+  isDarwin = pkgs.stdenv.hostPlatform.isDarwin;
+  isLinux = pkgs.stdenv.hostPlatform.isLinux;
   isWSL = config._module.args.isWSL or false;
 in
 {
@@ -42,6 +42,7 @@ in
       vimAlias = true;
       withPython3 = true;
       withNodeJs = true;
+      withRuby = true;
       extraPackages = with pkgs; [
         (vimPlugins.nvim-treesitter.withAllGrammars)
       ];
@@ -54,6 +55,7 @@ in
     programs.yazi = {
       enable = true;
       enableZshIntegration = true;
+      shellWrapperName = "y";
     };
 
     #-------------------------------------------------------------------
@@ -62,7 +64,9 @@ in
 
     programs.go = {
       enable = true;
-      goPath = "code/go";
+      env = {
+        GOPATH = "code/go";
+      };
     };
 
     #-------------------------------------------------------------------

@@ -17,7 +17,7 @@
       # LSP servers (language-agnostic)
       lua-language-server
       typescript-language-server
-      dockerfile-language-server-nodejs
+      dockerfile-language-server
       yaml-language-server
       terraform-ls
       helm-ls
@@ -63,8 +63,8 @@
       # Languages
       gcc
       bun
-      nodePackages.pnpm
-      nodePackages.yarn
+      pnpm
+      yarn
       typescript
       luarocks
 

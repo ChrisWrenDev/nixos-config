@@ -5,9 +5,9 @@
   ...
 }: let
   isWSL = config._module.args.isWSL or false;
-  inputs = config._module.args.inputs or { };
-  isDarwin = pkgs.stdenv.isDarwin;
-  isLinux = pkgs.stdenv.isLinux;
+  inputs = config._module.args.inputs or {};
+  isDarwin = pkgs.stdenv.hostPlatform.isDarwin;
+  isLinux = pkgs.stdenv.hostPlatform.isLinux;
 
   # For our MANPAGER env var
   # https://github.com/sharkdp/bat/issues/1145
@@ -50,6 +50,7 @@ in {
       pkgs.ripgrep
       pkgs.tree
       pkgs.watch
+      pkgs.opencode
 
       pkgs.zigpkgs."0.13.0"
 
@@ -64,7 +65,7 @@ in {
       pkgs.chromium
       pkgs.valgrind
       pkgs.zathura
-      pkgs.xfce.xfce4-terminal
+      pkgs.xfce4-terminal
     ]);
 
   #---------------------------------------------------------------------
@@ -111,6 +112,7 @@ in {
 
   # Make cursor not tiny on HiDPI screens
   home.pointerCursor = lib.mkIf isLinux {
+    enable = true;
     name = "Vanilla-DMZ";
     package = pkgs.vanilla-dmz;
     size = 128;

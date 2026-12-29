@@ -12,7 +12,7 @@ in {
 
   config = lib.mkIf cfg.enable {
     # Use the stable kernel track
-    hardware.microsoft-surface.kernelVersion = "stable";
+    hardware.microsoft-surface.kernelVersion = lib.mkDefault "stable";
 
     # Touchscreen and pen support (Intel Precise Touch & Stylus)
     services.iptsd = {

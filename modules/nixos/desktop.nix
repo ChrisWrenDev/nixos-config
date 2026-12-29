@@ -90,8 +90,7 @@
   fonts.packages = with pkgs; [
     nerd-fonts.fira-code
     nerd-fonts.jetbrains-mono
-    noto-fonts-emoji
-    noto-fonts-extra
+    noto-fonts-color-emoji
     cascadia-code
     font-awesome
   ];
@@ -102,7 +101,7 @@
     chromium
     killall
     gnupg
-    pinentry
+    pinentry-gnome3
     pinentry-curses
 
     # Hyprland ecosystem
@@ -125,7 +124,7 @@
 
     # Desktop apps
     alacritty
-    bitwarden
+    bitwarden-desktop
     bitwarden-cli
     obsidian
     signal-desktop
@@ -137,7 +136,7 @@
     gnome-disk-utility
     pinta
     xournalpp
-    libreoffice-fresh
+    libreoffice
     mpv
     imv
 
