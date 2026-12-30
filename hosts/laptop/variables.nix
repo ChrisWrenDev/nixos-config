@@ -26,7 +26,7 @@
 
     autoUpgrade = false;
     autoGarbageCollector = true;
-    impermanenceEnabled = true;
+    impermanenceEnabled = false;
   };
 
   # DON'T TOUCH THIS

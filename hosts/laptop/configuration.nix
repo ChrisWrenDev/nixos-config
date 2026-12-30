@@ -1,7 +1,12 @@
-{config, ...}: {
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}: {
   imports = [
     # Mostly system related configuration
-    ../../nixos/nvidia.nix # CHANGEME: Remove this line if you don't have an Nvidia GPU
+    # ../../nixos/nvidia.nix # CHANGEME: Remove this line if you don't have an Nvidia GPU
     ../../nixos/audio.nix
     ../../nixos/bluetooth.nix
     ../../nixos/fonts.nix
@@ -18,9 +23,9 @@
 
     # CHANGEME: You should probably remove those things:
     ./wireguard.nix
-    ./persistence.nix # impermanence: what to keep once "/" is wiped on boot
+    # ./persistence.nix # impermanence: what to keep once "/" is wiped on boot
     ./usbguard.nix
-    ./disko.nix
+    # ./disko.nix
     ./secrets
 
     # You should let those lines as is
@@ -31,6 +36,25 @@
   home-manager.users."${config.var.username}" = import ./home.nix;
 
   users.users.${config.var.username}.hashedPassword = "$y$j9T$A7gH534UczuBxulj9IfEu1$ImRy3lpYpemRWNVIkA7efKPWXneFiqhZnEF1aMkWcD8"; # CHANGEME: This is my password
+
+  services.xserver.videoDrivers = ["nvidia"];
+  hardware.graphics.enable = true;
+  hardware.nvidia = {
+    modesetting.enable = true;
+    open = false;
+    package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+    prime = {
+      intelBusId = "PCI:0:2:0";
+      nvidiaBusId = "PCI:2:0:0";
+      offload = {
+        enable = true;
+        enableOffloadCmd = true;
+      };
+    };
+  };
+
+  # boot.kernelPackages = lib.mkForce pkgs.linuxPackages;
+  hardware.microsoft-surface.kernelVersion = "longterm";
 
   # Don't touch this
   system.stateVersion = "26.05";
