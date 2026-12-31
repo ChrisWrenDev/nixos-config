@@ -131,7 +131,8 @@ sudo nixos-rebuild switch --flake ~/.config/nixos#yourhostname
 
 - [SERVER](docs/SERVER.md): Check out the server documentation
 - [THEMES](docs/THEMES.md): How themes work and how to create your own
-- [NEOVIM](docs/NEOVIM.md): How to use the Neovim config in your own flake
+- [NEOVIM](docs/tui/neovim.md): How to use the Neovim config in your own flake and its shortcuts
+- [TUI](docs/tui/README.md): Shortcut references for Spotatui, tmux, fzf, Lazygit, Ghostty, and zsh
 
 - [CONTRIBUTING](docs/CONTRIBUTING.md): How to contribute
 - [LICENSE](LICENSE): MIT License
