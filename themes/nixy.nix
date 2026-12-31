@@ -7,10 +7,10 @@
   options.theme = lib.mkOption {
     type = lib.types.attrs;
     default = {
-      rounding = 20;
+      rounding = 0;
       bar-height = 36;
-      gaps-in = 8;
-      gaps-out = 8 * 2;
+      gaps-in = 0;
+      gaps-out = 0;
       active-opacity = 0.96;
       inactive-opacity = 0.92;
       blur = false;

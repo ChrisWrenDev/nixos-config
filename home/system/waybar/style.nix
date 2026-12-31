@@ -27,14 +27,14 @@ in {
 
     #waybar {
         font-weight: 700;
-        background: transparent;
+        background: ${module-bg};
         font-size: ${font-size};
         color: ${fg};
     }
 
     .modules-center {
         background: ${module-bg};
-        border-radius: 100px;
+        border-radius: 0;
         padding: 6px 14px;
         box-shadow: none;
     }
@@ -73,7 +73,7 @@ in {
     #workspaces button {
         color: ${fg};
         font-size: ${font-size};
-        border-radius: 100px;
+        border-radius: 0;
         padding: 0 3px;
         margin: 0;
     }
@@ -90,7 +90,7 @@ in {
     #workspaces button.active {
         color: ${module-bg};
         background: ${blue};
-        border-radius: 60px;
+        border-radius: 0;
         padding: 0 8px;
         margin: 0;
     }

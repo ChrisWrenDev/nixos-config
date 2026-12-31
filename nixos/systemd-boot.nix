@@ -14,7 +14,7 @@
       };
     };
     tmp.cleanOnBoot = true;
-    kernelPackages = lib.mkDefault pkgs.linuxPackages; # _zen, _hardened, _rt, _rt_latest, etc.
+    kernelPackages = lib.mkDefault pkgs.linuxPackages_latest; # _zen, _hardened, _rt, _rt_latest, etc. (mkDefault so host kernels like linux-surface can override)
 
     # Silent boot
     kernelParams = [

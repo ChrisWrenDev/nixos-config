@@ -9,7 +9,6 @@
   nightshiftToggleScript,
   ...
 }: let
-  gaps-out = config.theme.gaps-out;
   c = config.lib.stylix.colors;
 in {
   programs.waybar.settings = [
@@ -17,7 +16,7 @@ in {
       layer = "top";
       position = "top";
       height = config.theme.bar-height;
-      margin = "${toString gaps-out} ${toString gaps-out} 0";
+      margin = "0";
       modules-center = ["custom/osd" "custom/osd-sep" "clock" "tray" "hyprland/workspaces" "custom/network" "custom/bluetooth" "battery" "group/drawer"];
 
       # ── Modules ─────────────────────────────────────────────────────────
