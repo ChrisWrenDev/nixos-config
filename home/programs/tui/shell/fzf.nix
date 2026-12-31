@@ -12,6 +12,7 @@ in {
   programs.fzf = {
     enable = true;
     enableZshIntegration = true;
+    tmux.enableShellIntegration = true;
 
     defaultCommand = "fd --type f --hidden --strip-cwd-prefix";
     fileWidgetCommand = "fd --type f --hidden --strip-cwd-prefix";

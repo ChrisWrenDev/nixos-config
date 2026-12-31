@@ -20,6 +20,19 @@ Prefix is not overridden, so it remains `Ctrl-b`.
 
 No custom `bind` overrides are defined; the shortcuts below are tmux defaults adapted to the settings above.
 
+## Project picker
+
+Sesh is bound to `prefix T`. It opens an fzf popup combining active tmux sessions, configured projects, and zoxide directories; see [sesh](sesh.md).
+
+## tmux-resurrect
+
+Plugin: `tmuxPlugins.resurrect` (saved state persists in `~/.local/share/tmux/resurrect`).
+
+| Key | Action |
+| --- | ------ |
+| `prefix Ctrl-s` | Save current tmux state |
+| `prefix Ctrl-r` | Restore saved tmux state |
+
 ## Sessions
 
 | Key | Action |

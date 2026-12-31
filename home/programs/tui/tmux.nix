@@ -1,6 +1,10 @@
 {
+  pkgs,
+  ...
+}: {
   programs.tmux = {
     enable = true;
+    plugins = with pkgs; [tmuxPlugins.resurrect];
     terminal = "tmux-256color";
     historyLimit = 50000;
     keyMode = "vi";
