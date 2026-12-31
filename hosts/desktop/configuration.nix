@@ -13,6 +13,8 @@
     ../../nixos/hyprland.nix
     ../../nixos/steam.nix
     ../../nixos/ollama.nix
+    ../../nixos/tailscale.nix
+    ../../nixos/syncthing.nix
     ../../home/programs/gui/helium/system.nix
 
     ./secrets

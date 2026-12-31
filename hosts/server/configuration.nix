@@ -7,6 +7,8 @@
     ../../nixos/users.nix
     ../../nixos/utils.nix
     ../../nixos/amd-graphics.nix
+    ../../nixos/tailscale.nix
+    ../../nixos/syncthing.nix
 
     # NixOS server modules
     ../../server-modules/ssh.nix

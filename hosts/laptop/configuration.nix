@@ -18,6 +18,8 @@
     ../../nixos/utils.nix
     ../../nixos/hyprland.nix
     ../../nixos/steam.nix
+    ../../nixos/tailscale.nix
+    ../../nixos/syncthing.nix
     ../../home/programs/gui/helium/system.nix
 
     # Host-specific extras from the template (disabled until adapted to this laptop):
