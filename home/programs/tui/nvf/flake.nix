@@ -17,6 +17,13 @@
     modules = [
       ./options.nix
       ./languages.nix
+      ./autopairs.nix
+      ./harpoon.nix
+      ./flash.nix
+      ./oil.nix
+      ./undotree.nix
+      ./gitsigns.nix
+      ./diffview.nix
       ./picker.nix
       ./snacks.nix
       ./keymaps.nix

@@ -82,9 +82,13 @@
       };
       astro.enable = true;
       go.enable = true;
+      rust.enable = true;
+      yaml.enable = true;
+      json.enable = true;
+      clang.enable = true;
       markdown = {
         enable = true;
-        format.type = ["prettier"];
+        format.type = ["mdformat"];
         extensions = {
           markview-nvim = {
             enable = true;
@@ -100,7 +104,10 @@
       typescript.enable = true;
       css.enable = true;
       svelte.enable = true;
-      html.enable = true;
+      html = {
+        enable = true;
+        treesitter.autotagHtml = true;
+      };
       bash.enable = true;
       nix.enable = true;
       lua.enable = true;

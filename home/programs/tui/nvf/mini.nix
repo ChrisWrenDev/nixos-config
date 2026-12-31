@@ -59,12 +59,12 @@
         items = [
           {
             name = "files";
-            action = lib.mkLuaInline "function() Snacks.picker.files() end";
+            action = lib.mkLuaInline "function() require('telescope.builtin').find_files() end";
             section = "";
           }
           {
             name = "directories";
-            action = lib.mkLuaInline "function() Snacks.explorer() end";
+            action = lib.mkLuaInline "function() require('oil').open() end";
             section = "";
           }
           {
@@ -79,7 +79,7 @@
           }
           {
             name = "recent";
-            action = lib.mkLuaInline "function() Snacks.picker.recent() end";
+            action = lib.mkLuaInline "function() require('telescope.builtin').oldfiles() end";
             section = "";
           }
         ];
@@ -88,7 +88,7 @@
     comment.enable = true;
     icons.enable = true;
     indentscope.enable = true;
-    pairs.enable = true;
+    pairs.enable = false;
     diff.enable = true;
     git.enable = true;
     jump2d.enable = true;

@@ -49,14 +49,14 @@
         action = "<cmd>lua Snacks.terminal.toggle(nil, { style = 'float' })<cr>";
         desc = "Toggle terminal (float)";
       }
+      # UI
       {
-        key = "<leader>tg";
+        key = "<leader>uz";
         mode = "n";
         silent = true;
-        action = "<cmd>lua Snacks.lazygit()<cr>";
-        desc = "Lazygit";
+        action = "<cmd>lua Snacks.zen()<cr>";
+        desc = "Toggle Zen Mode";
       }
-      # UI
       {
         key = "<leader>uw";
         mode = "n";

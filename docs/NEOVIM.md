@@ -36,5 +36,5 @@ Then import the home-manager module in your home configuration:
 | `keymaps.nix`   | All key mappings (leader: `space`)                                     |
 | `picker.nix`    | Snacks picker + oil.nvim                                               |
 | `snacks.nix`    | Snacks extras: image preview, zen mode, git signs, statuscolumn        |
-| `utils.nix`     | Bufferline, lualine, copilot, lazygit, toggleterm, autocomplete        |
+| `utils.nix`     | Bufferline, lualine, copilot, toggleterm, autocomplete                 |
 | `mini.nix`      | Mini.nvim suite: ai, clue, comment, diff, git, icons, indentscope, jump2d, pairs, starter, statusline, surround |
