@@ -14,8 +14,6 @@ in {
   ];
 
   environment.variables = {
-    LIBVA_DRIVER_NAME = "nvidia";
-    __GLX_VENDOR_LIBRARY_NAME = "nvidia";
     __GL_GSYNC_ALLOWED = "1";
     __GL_VRR_ALLOWED = "1";
     NVD_BACKEND = "direct";
@@ -51,8 +49,6 @@ in {
       enable32Bit = true;
       extraPackages = with pkgs; [
         nvidia-vaapi-driver
-        libva-vdpau-driver
-        libvdpau-va-gl
         egl-wayland
         vulkan-loader
         libva
@@ -62,8 +58,8 @@ in {
 
   # Nix cache for CUDA
   nix.settings = {
-    substituters = ["https://cuda-maintainers.cachix.org"];
-    trusted-public-keys = [
+    extra-substituters = ["https://cuda-maintainers.cachix.org"];
+    extra-trusted-public-keys = [
       "cuda-maintainers.cachix.org-1:0dq3bujKpuEPMCX6U4WylrUDZ9JyUG0VpVZa7CNfq5E="
     ];
   };

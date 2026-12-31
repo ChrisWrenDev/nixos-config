@@ -8,7 +8,6 @@
   home.packages = with pkgs; [
     # I love TUIs
     caligula # User-friendly, lightweight TUI for disk imaging (ISO, USB BOOT)
-    tealdeer # Fast tldr client
     sttr # A minimalist CyberChef-like, cross-platform CLI app for performing various operations on strings
     slides # A terminal-based presentation tool that allows you to create and deliver presentations directly from the command line
     pom # Pomodoro timer in your terminal
@@ -18,7 +17,6 @@
     mcat # Cat command for documents / images / videos and more
     lazyjournal
 
-    httpie # Command-line HTTP client, a user-friendly cURL replacement
     gh # GitHub
     figlet # Transform text into ASCII art
     pastel # Command-line tool to generate, analyze, convert and manipulate colors
@@ -37,6 +35,6 @@
   ];
 
   home.persistence."/persist" = lib.mkIf (config.var.impermanenceEnabled or false) {
-    directories = [".config/gh" ".config/gh-dash"];
+    directories = [".config/gh"];
   };
 }

@@ -73,7 +73,7 @@ in {
       "documents",
       "downloads",
       "pictures",
-      { title = "Notes", path = "~/Notes" },
+      { title = "Notes", path = "~/notes" },
       { title = "Cyber", path = "~/Cyber" },
       { title = "Projects", path = "~/Projects" },
       { title = "NixOS Config", path = "~/.config/nixos" },

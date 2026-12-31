@@ -6,7 +6,6 @@ Each page separates bindings configured here from application defaults.
 | Page | Config | Notes |
 | ---- | ------ | ----- |
 | [Neovim](neovim.md) | `home/programs/tui/nvf/` | Configured keymaps, plugin defaults, LSP, pickers |
-| [Spotatui](spotatui.md) | `home/programs/tui/spotatui/default.nix` | Fully custom keybindings |
 | [tmux](tmux.md) | `home/programs/tui/tmux.nix` | vi copy mode, mouse, 1-based windows/panes, resurrect |
 | [sesh](sesh.md) | `home/programs/tui/shell/sesh.nix` | tmux project picker (`prefix T`), configured projects, CLI commands |
 | [fzf](fzf.md) | `home/programs/tui/shell/fzf.nix` | Shell integration + custom Ctrl-F picker |

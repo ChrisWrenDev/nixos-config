@@ -10,6 +10,7 @@
     ../../nixos/tuigreet.nix
     ../../nixos/users.nix
     ../../nixos/utils.nix
+    ../../nixos/hardening.nix
     ../../nixos/hyprland.nix
     ../../nixos/steam.nix
     ../../nixos/ollama.nix
@@ -24,6 +25,8 @@
   ];
 
   home-manager.users."${config.var.username}" = import ./home.nix;
+
+  zramSwap.enable = true;
 
   users.users.${config.var.username}.hashedPasswordFile = config.sops.secrets.hashed-password.path;
 

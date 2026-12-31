@@ -15,6 +15,13 @@ in {
   networking = {
     hostName = hostname;
     networkmanager.enable = true;
+    firewall = {
+      enable = true;
+      allowPing = false;
+      trustedInterfaces = ["tailscale0"];
+      allowedTCPPorts = [53317]; # LocalSend
+      allowedUDPPorts = [53317 5353]; # LocalSend + mDNS
+    };
   };
 
   systemd.services.NetworkManager-wait-online.enable = false;
@@ -23,8 +30,7 @@ in {
     dates = "04:00";
     flake = "${configDir}";
     flags = [
-      "--update-input"
-      "nixpkgs"
+      "--upgrade"
       "--commit-lock-file"
     ];
     allowReboot = false;
@@ -92,8 +98,6 @@ in {
       gnupg
       openssl
       vim
-      go
-      comma
       zip
       unzip
       optipng
@@ -137,5 +141,4 @@ in {
     ];
   };
 
-  security.rtkit.enable = true;
 }

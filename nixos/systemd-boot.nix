@@ -9,6 +9,7 @@
       efi.canTouchEfiVariables = true;
       systemd-boot = {
         enable = true;
+        editor = false;
         consoleMode = "auto";
         configurationLimit = 8;
       };

@@ -60,21 +60,17 @@
       # Change default
       vim = "nvim";
       vi = "nvim";
-      cd = "z";
       ls = "eza --icons=always --no-quotes";
       tree = "eza --icons=always --tree --no-quotes";
       cat = "bat --theme=base16 --color=always --paging=never --tabs=2 --wrap=never --plain";
       mkdir = "mkdir -p";
-      nix-shell = "nix-shell --command zsh";
-      grep = "rg --color=auto";
       diff = "diff --color=auto";
       df = "df -h";
 
       # Shortcuts
-      spt = "spotatui";
       open = "${pkgs.xdg-utils}/bin/xdg-open";
 
-      notes = "nvim ~/Notes/index.md --cmd 'cd ~/notes' -c ':lua Snacks.picker.smart()'";
+      notes = "nvim ~/notes/index.md --cmd 'cd ~/notes' -c ':lua Snacks.picker.smart()'";
 
       # git
       g = "lazygit";

@@ -16,6 +16,7 @@
     # ../../nixos/autologin.nix # Expects a LUKS root password; this laptop uses unencrypted ext4, so use tuigreet
     ../../nixos/users.nix
     ../../nixos/utils.nix
+    ../../nixos/hardening.nix
     ../../nixos/hyprland.nix
     ../../nixos/steam.nix
     ../../nixos/tailscale.nix
@@ -36,37 +37,16 @@
 
   home-manager.users."${config.var.username}" = import ./home.nix;
 
+  zramSwap.enable = true;
+
   # kbd console keymap is "uk" (unlike XKB/Hyprland "gb"); otherwise loadkeys fails at boot
   console.keyMap = lib.mkForce "uk";
 
   # Offer only the UWSM-managed Hyprland session so graphical-session.target and `uwsm app` bindings work
-  services.greetd.settings.default_session.command = lib.mkForce (let
-    c = config.lib.stylix.colors;
-    sessionDir = pkgs.runCommand "wayland-sessions-uwsm" {} ''
-      mkdir -p $out
-      ln -s ${config.programs.hyprland.package}/share/wayland-sessions/hyprland-uwsm.desktop $out/hyprland-uwsm.desktop
-    '';
-    theme = lib.concatStringsSep ";" [
-      "border=#${c.base0D}"
-      "text=#${c.base05}"
-      "prompt=#${c.base0D}"
-      "action=#${c.base0C}"
-      "button=#${c.base0D}"
-      "container=#${c.base00}"
-      "input=#${c.base02}"
-    ];
-  in "${pkgs.writeShellScript "tuigreet-uwsm" ''
-    exec ${pkgs.tuigreet}/bin/tuigreet \
-      --time \
-      --time-format '%H:%M  %A %d %B' \
-      --sessions ${sessionDir} \
-      --asterisks \
-      --greeting 'Welcome' \
-      --container-padding 2 \
-      --theme '${theme}' \
-      --power-shutdown 'systemctl poweroff' \
-      --power-reboot 'systemctl reboot'
-  ''}");
+  tuigreet.sessions = toString (pkgs.runCommand "wayland-sessions-uwsm" {} ''
+    mkdir -p $out
+    ln -s ${config.programs.hyprland.package}/share/wayland-sessions/hyprland-uwsm.desktop $out/hyprland-uwsm.desktop
+  '');
 
   users.users.${config.var.username} = {
     hashedPassword = "$6$epwox8wAJ/.OETm7$nB0m6xAFy7ebklXNXya1N2bc4xxhfB3YRdc2o/JlHyd0qVGWJMyQ7Y/wexY21GYfGxh6WPMO4OoiKrPcrI1jp/"; # Same password as your previous config

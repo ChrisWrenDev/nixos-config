@@ -30,6 +30,8 @@ in
       [
         doctoc
         python3
+        deadnix
+        statix
       ]
       ++ hooks.enabledPackages;
 

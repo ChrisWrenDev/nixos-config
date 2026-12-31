@@ -20,7 +20,7 @@
         }
         {
           name = "notes";
-          path = "${config.home.homeDirectory}/Notes";
+          path = "${config.home.homeDirectory}/notes";
         }
         {
           name = "cyber";

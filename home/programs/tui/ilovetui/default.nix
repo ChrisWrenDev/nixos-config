@@ -1,7 +1,7 @@
 {config, ...}: let
   c = config.lib.stylix.colors;
 in {
-  home.file.".config/ilovetui/config.yaml".text = ''
+  xdg.configFile."ilovetui/config.yaml".text = ''
     colors:
       base00: "#${c.base00}" # Background
       base01: "#${c.base01}" # Lighter Background / Status Bars

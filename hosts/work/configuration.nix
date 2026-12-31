@@ -10,6 +10,7 @@
     ../../nixos/autologin.nix # Skip first TUIGreet login, use LUKS password to unlock the keyring
     ../../nixos/users.nix
     ../../nixos/utils.nix
+    ../../nixos/hardening.nix
     ../../nixos/hyprland.nix
     ../../nixos/tailscale.nix
     ../../nixos/syncthing.nix
@@ -27,6 +28,8 @@
   ];
 
   home-manager.users."${config.var.username}" = import ./home.nix;
+
+  zramSwap.enable = true;
 
   users.users.${config.var.username}.hashedPassword = "$y$j9T$quUlRuvuYJ18asD8SUrh11$0mHCP7ZRIOYjNHY0oT.aFfVho1V0M65eClLzVo0RARD"; # CHANGEME: This is my password
 

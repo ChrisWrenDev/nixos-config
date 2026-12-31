@@ -8,8 +8,8 @@
     text = ["nvim-ghostty.desktop"];
     code = ["nvim-ghostty.desktop"];
     image = ["imv-dir.desktop"];
-    audio = ["vlc.desktop"];
-    video = ["vlc.desktop"];
+    audio = ["mpv.desktop"];
+    video = ["mpv.desktop"];
     directory = ["elio.desktop"];
     office = ["onlyoffice-desktopeditors.desktop"];
     pdf = ["onlyoffice-desktopeditors.desktop"];
@@ -149,7 +149,7 @@ in {
       publicShare = null;
       templates = null;
       extraConfig = {
-        NOTES = "${config.home.homeDirectory}/Notes";
+        NOTES = "${config.home.homeDirectory}/notes";
         CYBER = "${config.home.homeDirectory}/Cyber";
       };
     };

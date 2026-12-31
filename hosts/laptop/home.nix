@@ -23,7 +23,6 @@
     # ../../home/programs/tui/git/signing.nix # Disabled: enables commit signing with template's SSH key
     ../../home/programs/tui/nixy
     ../../home/programs/tui/nix-utils
-    ../../home/programs/tui/spotatui
     ../../home/programs/tui/elio
     ../../home/programs/tui/wikiman
     ../../home/programs/tui/pkgs.nix
@@ -60,7 +59,7 @@
         ".local/state"
         ".cache"
         ".steam"
-        "Notes"
+        "notes"
         "Projects"
         "Documents"
         "Downloads"
