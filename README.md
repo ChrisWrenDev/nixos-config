@@ -55,7 +55,7 @@ _secrets_, and _custom theming_ all in one place.
 ## Screenshots
 
 ![Home](.github/assets/screenshots/1.png)
-![Neovim and spotify](.github/assets/screenshots/2.png)
+![Neovim](.github/assets/screenshots/2.png)
 ![Browser and file explorer](.github/assets/screenshots/3.png)
 
 ## Architecture
@@ -132,7 +132,7 @@ sudo nixos-rebuild switch --flake ~/.config/nixos#yourhostname
 - [SERVER](docs/SERVER.md): Check out the server documentation
 - [THEMES](docs/THEMES.md): How themes work and how to create your own
 - [NEOVIM](docs/tui/neovim.md): How to use the Neovim config in your own flake and its shortcuts
-- [TUI](docs/tui/README.md): Shortcut references for Spotatui, tmux, fzf, Lazygit, Ghostty, and zsh
+- [TUI](docs/tui/README.md): Shortcut references for tmux, fzf, Lazygit, Ghostty, and zsh
 
 - [CONTRIBUTING](docs/CONTRIBUTING.md): How to contribute
 - [LICENSE](LICENSE): MIT License

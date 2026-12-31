@@ -22,8 +22,6 @@ fzf shell integration also provides `Ctrl-T`, `Ctrl-R`, and `Alt-C`; see [fzf](f
 | ----- | ---------- |
 | `ls` / `tree` | `eza` with icons |
 | `cat` | `bat` |
-| `cd` | `z` |
-| `grep` | `rg --color=auto` |
 | `g` | `lazygit` |
 | `notes` | Open notes in Neovim with Snacks picker |
 | `ga` / `gc` / `gp` / `gpl` | `git add` / `commit` / `push` / `pull` |
