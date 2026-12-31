@@ -34,11 +34,6 @@
                       icon = "si:adguard";
                     }
                     {
-                      title = "Blog";
-                      url = "https://${domain}";
-                      icon = "si:blogger";
-                    }
-                    {
                       title = "Gitea";
                       url = "https://git.${domain}";
                       icon = "si:gitea";
@@ -77,11 +72,6 @@
                       title = "BentoPDF";
                       url = "https://pdf.${domain}";
                       icon = "sh:bentopdf";
-                    }
-                    {
-                      title = "Default-creds";
-                      url = "https://default-creds.${domain}";
-                      icon = "si:passbolt";
                     }
                     {
                       title = "Cyberchef";
@@ -139,7 +129,7 @@
               type = "dns-stats";
               service = "adguard";
               url = adguardUrl;
-              username = "hadi";
+              username = "user";
               password = "\${secret:adguard-pwd}";
             }
 
@@ -162,10 +152,6 @@
                     {
                       title = "Cloudflare Zero Trust";
                       url = "https://one.dash.cloudflare.com/";
-                    }
-                    {
-                      title = "Cloudflare Access";
-                      url = "https://anotherhadi.cloudflareaccess.com";
                     }
                   ];
                 }

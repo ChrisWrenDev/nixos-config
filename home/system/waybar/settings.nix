@@ -42,7 +42,6 @@ in {
         tooltip-format = "{capacity}%  ·  {time}";
         tooltip-format-full = "Full\n{capacity}%";
         tooltip-format-charging = "Charging\n{capacity}%  ·  {time}";
-        on-click = "${pkgs.ghostty}/bin/ghostty +new-window -e ${pkgs.nur.repos.anotherhadi.settuings}/bin/settuings --page power";
         states = {
           warning = 30;
           critical = 15;
@@ -72,7 +71,6 @@ in {
         exec-if = "${pkgs.bluez}/bin/bluetoothctl list 2>/dev/null | grep -q Controller";
         return-type = "json";
         interval = 5;
-        on-click = "${pkgs.ghostty}/bin/ghostty +new-window -e ${pkgs.nur.repos.anotherhadi.settuings}/bin/settuings --page bluetooth";
       };
 
       "custom/osd" = {
@@ -98,7 +96,6 @@ in {
         tooltip-format = "{volume}%";
         format-muted = "<span size='12pt'>󰝟</span>";
         scroll-step = 2;
-        on-click = "${pkgs.ghostty}/bin/ghostty +new-window -e ${pkgs.nur.repos.anotherhadi.settuings}/bin/settuings --page audio";
         format-icons = {
           headphone = "";
           hands-free = "";
@@ -124,7 +121,6 @@ in {
         exec = "${networkScript}";
         return-type = "json";
         interval = 10;
-        on-click = "${pkgs.ghostty}/bin/ghostty +new-window -e ${pkgs.nur.repos.anotherhadi.settuings}/bin/settuings --page network";
       };
 
       tray = {

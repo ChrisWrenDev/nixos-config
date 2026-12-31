@@ -35,6 +35,4 @@
 
   # Forensics
   binwalk
-  pkgs.nur.repos.anotherhadi.spilltea
-  pkgs.nur.repos.anotherhadi.jwt-tui
 ])

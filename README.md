@@ -8,16 +8,16 @@
 
 <br>
 <div align="center">
-    <a href="https://github.com/anotherhadi/nixy/stargazers">
-        <img src="https://img.shields.io/github/stars/anotherhadi/nixy?color=A89AD1&labelColor=0b0b0b&style=for-the-badge&logo=starship&logoColor=A89AD1">
+    <a href="https://github.com/ChrisWrenDev/nixos-config/stargazers">
+        <img src="https://img.shields.io/github/stars/ChrisWrenDev/nixos-config?color=A89AD1&labelColor=0b0b0b&style=for-the-badge&logo=starship&logoColor=A89AD1">
     </a>
-    <a href="https://github.com/anotherhadi/nixy/">
-        <img src="https://img.shields.io/github/repo-size/anotherhadi/nixy?color=A89AD1&labelColor=0b0b0b&style=for-the-badge&logo=github&logoColor=A89AD1">
+    <a href="https://github.com/ChrisWrenDev/nixos-config/">
+        <img src="https://img.shields.io/github/repo-size/ChrisWrenDev/nixos-config?color=A89AD1&labelColor=0b0b0b&style=for-the-badge&logo=github&logoColor=A89AD1">
     </a>
     <a href="https://nixos.org">
         <img src="https://img.shields.io/badge/NixOS-unstable-blue.svg?style=for-the-badge&labelColor=0b0b0b&logo=NixOS&logoColor=A89AD1&color=A89AD1">
     </a>
-    <a href="https://github.com/anotherhadi/nixy/blob/main/LICENSE">
+    <a href="https://github.com/ChrisWrenDev/nixos-config/blob/main/LICENSE">
         <img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&colorA=0b0b0b&colorB=A89AD1&logo=unlicense&logoColor=A89AD1"/>
     </a>
 </div>
@@ -95,11 +95,11 @@ This folder contains server-related nixos modules. (gitea, cloudflared, self-hos
 
 ## Installation
 
-1. [Fork](https://github.com/anotherhadi/nixy/fork) this repo and clone it to
+1. [Fork](https://github.com/ChrisWrenDev/nixos-config/fork) this repo and clone it to
    your system:
 
 ```sh
-git clone https://github.com/anotherhadi/nixy ~/.config/nixos
+git clone https://github.com/ChrisWrenDev/nixos-config ~/.config/nixos
 ```
 
 2. Copy the `hosts/laptop` folder, rename it to match your system’s hostname,
@@ -131,8 +131,6 @@ sudo nixos-rebuild switch --flake ~/.config/nixos#yourhostname
 
 - [SERVER](docs/SERVER.md): Check out the server documentation
 - [THEMES](docs/THEMES.md): How themes work and how to create your own
-- [WALLPAPERS](https://github.com/anotherhadi/awesome-wallpapers): An awesome
-  collection of wallpapers
 - [NEOVIM](docs/NEOVIM.md): How to use the Neovim config in your own flake
 
 - [CONTRIBUTING](docs/CONTRIBUTING.md): How to contribute
@@ -141,7 +139,5 @@ sudo nixos-rebuild switch --flake ~/.config/nixos#yourhostname
 ---
 
 <div align="center">
-  <a href="https://github.com/anotherhadi/nixy">github</a> |
-  <a href="https://gitlab.com/anotherhadi_mirror/nixy">gitlab (mirror)</a> |
-  <a href="https://git.hadi.icu/anotherhadi/nixy">gitea (mirror)</a>
-</div
+  <a href="https://github.com/ChrisWrenDev/nixos-config">github</a>
+</div>

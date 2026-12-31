@@ -20,8 +20,8 @@
     extraLocale = "fr_FR.UTF-8";
 
     git = {
-      username = "Hadi";
-      email = "hadi@example.fr";
+      username = "User";
+      email = "user@example.com";
     };
 
     autoUpgrade = false;

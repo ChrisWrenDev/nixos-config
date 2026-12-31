@@ -72,9 +72,6 @@
     };
 
     polarity = "dark";
-    image = pkgs.fetchurl {
-      url = "https://raw.githubusercontent.com/anotherhadi/awesome-wallpapers/main/wallpapers/another-one.png";
-      sha256 = "sha256-bKke8RNz6qNxHSfLbU5xVVkG3tbFZW1sFjLB1hltcoI=";
-    };
+    image = pkgs.nixos-artwork.wallpapers.catppuccin-mocha.src;
   };
 }

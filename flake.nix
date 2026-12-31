@@ -1,5 +1,4 @@
 {
-  # https://github.com/anotherhadi/nixy
   description = ''
     Nixy simplifies and unifies the Hyprland ecosystem with a modular, easily customizable setup.
     It provides a structured way to manage your system configuration and dotfiles with minimal effort.
@@ -51,8 +50,6 @@
 
     # Server
     nixarr.url = "github:nix-media-server/nixarr";
-    default-creds.url = "github:anotherhadi/default-creds";
-    blog.url = "github:anotherhadi/blog";
   };
 
   outputs = inputs @ {

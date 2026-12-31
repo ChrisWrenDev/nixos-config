@@ -1,5 +1,5 @@
 {
-  description = "Hadi's NVF Neovim configuration";
+  description = "NVF Neovim configuration";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";

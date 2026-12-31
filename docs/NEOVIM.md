@@ -8,7 +8,7 @@ It can be used in three ways: run it directly, import it into another flake's ho
 No installation needed:
 
 ```sh
-nix run github:anotherhadi/nixy#nvim
+nix run github:ChrisWrenDev/nixos-config#nvim
 ```
 
 ## Use in another flake
@@ -16,7 +16,7 @@ nix run github:anotherhadi/nixy#nvim
 Add this repo as an input:
 
 ```nix
-inputs.nixy.url = "github:anotherhadi/nixy";
+inputs.nixy.url = "github:ChrisWrenDev/nixos-config";
 ```
 
 Then import the home-manager module in your home configuration:

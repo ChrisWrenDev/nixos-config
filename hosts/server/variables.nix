@@ -10,7 +10,7 @@
 
   config.var = {
     hostname = "jack";
-    username = "hadi";
+    username = "user";
     configDirectory = "/home/" + config.var.username + "/.config/nixos"; # The path of the nixos configuration directory
 
     keyboardLayout = "fr";
@@ -20,14 +20,14 @@
     extraLocale = "fr_FR.UTF-8";
 
     git = {
-      username = "Hadi";
-      email = "112569860+anotherhadi@users.noreply.github.com";
+      username = "User";
+      email = "user@example.com";
     };
 
     autoUpgrade = false;
     autoGarbageCollector = true;
 
-    domain = "hadi.icu";
+    domain = "example.com";
     tunnelId = "a1dfa315-7fc3-4a65-8c02-8387932c35c3";
     networkInterface = "enp3s0";
   };
